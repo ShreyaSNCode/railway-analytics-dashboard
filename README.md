@@ -204,11 +204,7 @@ streamlit run app.py
 
 Add your deployed Streamlit website link here.
 
-Example:
-
-```text
-https://railway-analytics-dashboard.streamlit.app
-```
+http://localhost:8501/
 
 ---
 
