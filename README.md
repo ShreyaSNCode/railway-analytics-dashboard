@@ -1,5 +1,14 @@
 # 🚆 Railway Analytics Hub
 
+### Train Schedule Analysis & Route Enquiry System
+
+![Python](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge&logo=python)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red?style=for-the-badge&logo=streamlit)
+![Project](https://img.shields.io/badge/Project-Completed-brightgreen?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+
+---
+
 ## 📌 Problem Statement
 
 Railway passengers often face difficulties in identifying direct trains, understanding route patterns, and analyzing station traffic efficiently.
