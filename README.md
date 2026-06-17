@@ -215,6 +215,8 @@ Add your deployed Streamlit website link here.
 
 http://localhost:8501/
 
+Network URL: http://192.168.0.5:8501
+
 ---
 
 # 📸 Dashboard Modules
